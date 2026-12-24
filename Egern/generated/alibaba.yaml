@@ -7,7 +7,6 @@ domain_set:
   - api.alibabacloud.com
   - cn.alibabacloud.com
   - status.alibabacloud.com
-  - ykimg.alicdn.com
 
 domain_suffix_set:
   - 11222.cn
