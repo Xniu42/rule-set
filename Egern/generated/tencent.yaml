@@ -558,6 +558,7 @@ domain_suffix_set:
   - tencentcloudapi.com
   - tencentcloudclub.com
   - tencentcloudcr.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudns.com
   - tencentcloudsec.com
@@ -577,6 +578,7 @@ domain_suffix_set:
   - tencentgames.com
   - tencentid.com
   - tencentidentity.com
+  - tencentmaas.com
   - tencentmiying.com
   - tencentmusic.com
   - tencentproxy.com

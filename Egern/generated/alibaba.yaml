@@ -184,6 +184,7 @@ domain_suffix_set:
   - cheng.xin
   - cloudeagle.cn
   - cn-beijing.aliyuncs.com
+  - cn-beijing.maas.aliyuncs.com
   - cn-chengdu.aliyuncs.com
   - cn-guangzhou.aliyuncs.com
   - cn-hangzhou.aliyuncs.com
@@ -195,6 +196,7 @@ domain_suffix_set:
   - cueme.cn
   - damai.cn
   - danniao.com
+  - dashscope.aliyuncs.com
   - dayu.com
   - ddurl.to
   - dfkhgj.com
